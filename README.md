@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Maciej 👋
 
-<!--
-**ciameksw/ciameksw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a backend developer from Poland. I've worked with Go, Node.js and TypeScript since 2022, building and maintaining APIs and backend services for production systems. I also review code and handle deployments to Kubernetes on Google Cloud.
 
-Here are some ideas to get you started:
+### Now
+- 💻 Software Developer at WE AS WEB (formerly Anchor Software)
+- 🎓 Finishing a computer science degree at [West Pomeranian Business School](https://www.zpsb.pl/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+- **Languages:** Go, TypeScript, JavaScript
+- **Backend:** Node.js, REST APIs, microservices
+- **Databases:** PostgreSQL, MongoDB, Redis
+- **Infrastructure:** Docker, Kubernetes, Google Cloud (GCP)
+
+### Contact
+- 💼 [LinkedIn](https://www.linkedin.com/in/maciejkwapisz)
+- 📫 kwapisz.maciej.it@gmail.com
