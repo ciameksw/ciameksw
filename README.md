@@ -3,7 +3,7 @@
 I'm a backend developer from Poland. I've worked with Go, Node.js and TypeScript since 2022, building and maintaining APIs and backend services for production systems. I also review code and handle deployments to Kubernetes on Google Cloud.
 
 ### Now
-- 💻 Software Developer at WE AS WEB (formerly Anchor Software)
+- 💻 Software Developer at WE AS WEB
 - 🎓 Finishing a computer science degree at [West Pomeranian Business School](https://www.zpsb.pl/)
 
 ### Stack
